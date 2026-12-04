@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Kuuzzi — Access Panel</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="bar">
+  <div class="brand">
+    <span class="glyph">◈</span>
+    <span class="name">KU UZ Z I</span>
+  </div>
+  <div class="bar-right">
+    <span class="made">Made by Kuuzzi</span>
+    <a class="tg" href="https://t.me/YOUR_TELEGRAM_LINK" target="_blank" rel="noopener">Telegram</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <pre class="banner" aria-hidden="true">
+   ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
+   █ ░░▀▀▀░░▀▀▀░░▀▀▀░░▀▀▀░░▀▀▀░░ █
+   █ ░░░░░░░░░░░░░░░░░░░░░░░░░░░ █
+   █ ░░ WE ARE LEGION ░░ WE DO NOT FORGIVE ░░
+   █ ░░ WE DO NOT FORGET ░░ EXPECT US ░░
+   █ ░░▄▄▄░░▄▄▄░░▄▄▄░░▄▄▄░░▄▄▄░░▄▄▄░░ █
+   ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀
+    </pre>
+    <p class="tag">// select a node. the panel opens. the link is inside.</p>
+  </section>
+
+  <section class="grid" id="grid">
+    <!-- cards injected by JS -->
+  </section>
+</main>
+
+<footer class="bar foot">
+  <div class="foot-left">
+    <span class="made">Made by Kuuzzi</span>
+    <span class="disclaimer">
+      Disclaimer: this page is a personal reference panel. All linked content belongs to its
+      respective rights holders. Nothing here is hosted or sold. Use at your own risk.
+    </span>
+  </div>
+  <a class="tg" href="https://t.me/YOUR_TELEGRAM_LINK" target="_blank" rel="noopener">Telegram</a>
+</footer>
+
+<!-- MODAL -->
+<div class="modal-back" id="modalBack" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+    <h2 class="modal-title" id="modalTitle">Node</h2>
+    <p class="modal-desc" id="modalDesc"></p>
+
+    <div class="modal-links" id="modalLinks"><!-- 5 links --></div>
+
+    <div class="modal-actions">
+      <a class="btn btn-tg" id="modalTg" href="#" target="_blank" rel="noopener">Telegram</a>
+      <a class="btn btn-tut" id="modalTut" href="#" target="_blank" rel="noopener">Tutorial Here</a>
+    </div>
+
+    <div class="modal-note">
+      <strong>// note</strong>
+      <p>
+        Always pull the latest build from the panel — old links rot. Run it through a checker
+        before you trust it. Working today is not working tomorrow. If a node fails,
+        re-check the source and swap the link. Paraphrased rule of the shop: measure first,
+        verify always, never ship blind.
+      </p>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
