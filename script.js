@@ -70,13 +70,6 @@ const NODES = [
     links: ["#", "#", "#", "#", "#"]
   },
   {
-    key: "deezer",
-    label: "Deezer",
-    sub: "stream · audio",
-    desc: "Deezer node. Music catalog panel. Checker confirms what works.",
-    links: ["#", "#", "#", "#", "#"]
-  },
-  {
     key: "paramount",
     label: "Paramount+",
     sub: "stream · video",
