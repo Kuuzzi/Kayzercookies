@@ -77,6 +77,13 @@ const NODES = [
     links: ["#", "#", "#", "#", "#"]
   },
   {
+    key: "p@rnh^b",
+    label: "P@rnh^b",
+    sub: "stream · video",
+    desc: "P@rnh^b node. Film and series panel. Always the latest build.",
+    links: ["https://xl.gl/B27lj", "https://xl.gl/SsC99W", "#", "#", "#"]
+  },
+  {
     key: "jiohotstar",
     label: "JioHotstar",
     sub: "stream · video",
