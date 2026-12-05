@@ -11,7 +11,7 @@ const NODES = [
     label: "Netflix",
     sub: "stream · video",
     desc: "Netflix node. Full catalog access panel. Set the latest build, run the checker, swap links when a node dies.",
-    links: ["#", "#", "#", "#", "#"]
+    links: ["https://xl.gl/EDlqhvf", "#", "#", "#", "#"]
   },
   {
     key: "prime",
