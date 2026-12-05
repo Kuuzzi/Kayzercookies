@@ -18,7 +18,7 @@ const NODES = [
     label: "Prime Video",
     sub: "stream · video",
     desc: "Prime Video node. Amazon catalog panel. Verify each link before use — fresh is the only working state.",
-    links: ["#", "#", "#", "#", "#"]
+    links: ["https://xl.gl/A281nzp", "#", "#", "#", "#"]
   },
   {
     key: "claude",
@@ -53,7 +53,7 @@ const NODES = [
     label: "HBO Max",
     sub: "stream · video",
     desc: "HBO Max node. Series and film panel. Measure, verify, set.",
-    links: ["#", "#", "#", "#", "#"]
+    links: ["https://xl.gl/hPkRVxO", "https://xl.gl/L7Q2Ez", "https://xl.gl/20i7mfCr", "#", "#"]
   },
   {
     key: "youtube",
