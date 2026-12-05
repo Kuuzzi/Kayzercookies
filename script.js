@@ -67,7 +67,7 @@ const NODES = [
     label: "OnlyFans",
     sub: "stream · creator",
     desc: "OnlyFans node. Creator panel. Use current links only; old ones rot fast.",
-    links: ["#", "#", "#", "#", "#"]
+    links: ["https://xl.gl/tbHSA", "#", "#", "#", "#"]
   },
   {
     key: "paramount",
