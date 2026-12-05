@@ -18,14 +18,14 @@ const NODES = [
     label: "Prime Video",
     sub: "stream · video",
     desc: "Prime Video node. Amazon catalog panel. Verify each link before use — fresh is the only working state.",
-    links: ["https://xl.gl/A281nzp", "#", "#", "#", "#"]
+    links: ["https://xl.gl/A281nzp", "https://xl.gl/XlBxva1R", "#", "#", "#"]
   },
   {
     key: "claude",
     label: "Claude AI",
     sub: "ai · assistant",
     desc: "Claude AI node. Assistant access panel. Latest code always; a stale build is a dead node.",
-    links: ["#", "#", "#", "#", "#"]
+    links: ["https://xl.gl/Czb98b", "https://xl.gl/hoHPs", "https://xl.gl/aLAwhCaE", "https://xl.gl/xvROwpub", "https://xl.gl/DXSUxeZ"]
   },
   {
     key: "chatgpt",
