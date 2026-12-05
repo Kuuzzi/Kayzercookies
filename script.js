@@ -2,8 +2,8 @@
 //  NODE TABLE — edit these. links[0..4] are the 5 links.
 //  Leave href as "#" until you have the real url.
 // ============================================================
-const TELEGRAM_LINK = "https://t.me/YOUR_TELEGRAM_LINK";
-const TUTORIAL_LINK = "https://YOUR_TUTORIAL_LINK";
+const TELEGRAM_LINK = "https://t.me/Kayzerprems";
+const TUTORIAL_LINK = "https://kayzertut.vercel.app/";
 
 const NODES = [
   {
