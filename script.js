@@ -18,7 +18,7 @@ const NODES = [
     label: "Prime Video",
     sub: "stream · video",
     desc: "Prime Video node. Amazon catalog panel. Verify each link before use — fresh is the only working state.",
-    links: ["https://xl.gl/A281nzp", "https://xl.gl/XlBxva1R", "#", "#", "#"]
+    links: ["https://xl.gl/ZwX5ytPv"]
   },
   {
     key: "claude",
